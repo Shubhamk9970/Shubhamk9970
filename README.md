@@ -128,8 +128,8 @@ Indira Gandhi College of Engineering, University of Mumbai *(Dec 2021 – Jun 20
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=your-username&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Shubhamk9970&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Shubhamk9970&theme=tokyonight&hide_border=true" width="48%" />
 </p>
 
 ---
